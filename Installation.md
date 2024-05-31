@@ -1,6 +1,6 @@
 ## Installation
 
-> This application currently works only on Linux distros
+~~> This application currently works only on Linux distros
 
 ### Requirements
 * Python >= 3.6
@@ -44,4 +44,4 @@ yay -S lyrics-in-terminal
 > <b>Warning!</b>: if updating from version <= 1.1, please backup your custom config file as it will be overwritten.
 ```sh
 pip install -U lyrics-in-terminal
-```
+```~~~
